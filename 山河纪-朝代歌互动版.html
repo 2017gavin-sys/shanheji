@@ -1,16 +1,16 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>山河纪 · 中国历史朝代歌</title>
 <style>
-*{box-sizing:border-box}body{background:#f6f2e9;color:#173d37;margin:0;font-family:"Songti SC",serif}main{width:min(94vw,125vh,1280px);margin:auto;padding:3vh 0}header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{margin-bottom:2vh}h1{font-size:clamp(23px,3vw,40px);margin:0 auto 0 0;letter-spacing:.13em}small{font-size:14px;display:inline-block;letter-spacing:.08em;color:#905232;font-weight:400}video,iframe{width:100%;aspect-ratio:16/9;border:0;background:#122b27;display:block;border-radius:8px;box-shadow:0 12px 28px #19372826}nav{margin:3vh 0 1vh;font-size:14px}p{font-size:13px;color:#586e65;line-height:1.7}[hidden]{display:none!important}
+*{box-sizing:border-box}body{background:#0b1614;color:#e8d6ae;margin:0;font-family:"Songti SC",serif}main{width:min(94vw,125vh,1280px);margin:auto;padding:3vh 0}header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{margin-bottom:2vh}h1{font-size:clamp(23px,3vw,40px);margin:0 auto 0 0;letter-spacing:.13em}small{font-size:14px;display:inline-block;letter-spacing:.08em;color:#c9a96a;font-weight:400}video,iframe{width:100%;aspect-ratio:16/9;border:0;background:#07100e;display:block;border-radius:8px;box-shadow:0 12px 32px #00000080}nav{margin:3vh 0 1vh;font-size:14px}p{font-size:13px;color:#9db0a8;line-height:1.7}[hidden]{display:none!important}
 
-/* 仿古匾额，四角回纹 */
+/* 暗夜青金，四角回纹 */
 button{
-  --line:#bd9b65; --edge:#97723e;
+  --line:#8f7545; --edge:#b99a5e;
   position:relative; appearance:none; cursor:pointer; white-space:nowrap;
   font:600 16px/1.4 "Songti SC","STSong","SimSun",serif;
-  letter-spacing:.08em; color:#21463c; padding:0 22px; min-height:46px;
-  background:linear-gradient(#fffaf0,#f2e7d2);
+  letter-spacing:.08em; color:#e8d6ae; padding:0 22px; min-height:46px;
+  background:linear-gradient(#1a2b27,#101d1a);
   border:1px solid var(--edge); border-radius:2px;
-  box-shadow:0 2px 4px #53341012;
+  box-shadow:0 2px 6px #00000066;
   transition:color .18s,box-shadow .18s;
 }
 button::before{
@@ -23,18 +23,18 @@ button::before{
     var(--corner) right 4px bottom/1px 5px,var(--corner) right bottom 4px/5px 1px;
   background-repeat:no-repeat;
 }
-button:hover{--edge:#a34229;--line:#bd7654;color:#942f1e;background:#fff6e3}
+button:hover{--edge:#e0c285;--line:#c9a96a;color:#fff2d6;background:linear-gradient(#223832,#152622)}
 button.on{
-  --edge:#113c35;--line:#dab575;color:#fff1ce;
-  background:linear-gradient(125deg,#24564a,#10372f);
+  --edge:#f0d9a8;--line:#a9854b;color:#0e1a17;
+  background:linear-gradient(125deg,#e6cd97,#c5a263);
 }
 button.on::after{
   content:"";position:absolute;left:50%;bottom:3px;
   width:6px;height:6px;background:#b43b26;border:1px solid #f5cf8c;
   transform:translate(-50%,50%) rotate(45deg);
 }
-button:focus-visible{outline:2px solid #a03922;outline-offset:3px}
-button:active{box-shadow:inset 0 2px 6px #321d1040}
+button:focus-visible{outline:2px solid #e3c891;outline-offset:3px}
+button:active{box-shadow:inset 0 2px 6px #00000080}
 nav{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;container-type:inline-size}
 nav button{font-size:14px;letter-spacing:.04em;min-height:44px;padding:0 10px}
 @container (max-width:939px){nav button{grid-column:span 2}}
