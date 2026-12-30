@@ -1,42 +1,24 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>山河纪 · 中国历史朝代歌</title>
 <style>
-*{box-sizing:border-box}body{background:#f6f2e9;color:#173d37;margin:0;font-family:"Songti SC",serif}main{width:min(94vw,125vh,1280px);margin:auto;padding:3vh 0}header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{margin-bottom:2vh}h1{font-size:clamp(23px,3vw,40px);margin:0 auto 0 0;letter-spacing:.13em}small{font-size:14px;display:inline-block;letter-spacing:.08em;color:#905232;font-weight:400}video,iframe{width:100%;aspect-ratio:16/9;border:0;background:#122b27;display:block;border-radius:8px;box-shadow:0 12px 28px #19372826}nav{margin:3vh 0 1vh;font-size:14px}p{font-size:13px;color:#586e65;line-height:1.7}[hidden]{display:none!important}
+*{box-sizing:border-box}body{background:#ffffff;color:#1f2421;margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}main{width:min(94vw,125vh,1280px);margin:auto;padding:3vh 0}header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{margin-bottom:2vh}h1{font-size:clamp(23px,3vw,40px);font-weight:600;margin:0 auto 0 0;letter-spacing:.02em}small{font-size:13px;display:inline-block;letter-spacing:.02em;color:#6b7280;font-weight:400}video,iframe{width:100%;aspect-ratio:16/9;border:0;background:#111816;display:block;border-radius:12px;box-shadow:0 8px 24px #1f242114}nav{margin:3vh 0 1vh;font-size:14px}p{font-size:13px;color:#6b7280;line-height:1.7}[hidden]{display:none!important}
 
-/* 仿古匾额，四角回纹 */
+/* 极简现代，扁平圆角 */
 button{
-  --line:#bd9b65; --edge:#97723e;
   position:relative; appearance:none; cursor:pointer; white-space:nowrap;
-  font:600 16px/1.4 "Songti SC","STSong","SimSun",serif;
-  letter-spacing:.08em; color:#21463c; padding:0 22px; min-height:46px;
-  background:linear-gradient(#fffaf0,#f2e7d2);
-  border:1px solid var(--edge); border-radius:2px;
-  box-shadow:0 2px 4px #53341012;
-  transition:color .18s,box-shadow .18s;
+  font:500 15px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  letter-spacing:.02em; color:#374151; padding:0 18px; min-height:42px;
+  background:#f3f4f2;
+  border:1px solid #e2e5e1; border-radius:10px;
+  transition:background .15s,color .15s,border-color .15s;
 }
-button::before{
-  content:""; position:absolute; inset:3px; pointer-events:none;
-  border:1px solid var(--line);
-  --corner:linear-gradient(var(--line),var(--line));
-  background:var(--corner) left 4px top/1px 5px,var(--corner) left top 4px/5px 1px,
-    var(--corner) right 4px top/1px 5px,var(--corner) right top 4px/5px 1px,
-    var(--corner) left 4px bottom/1px 5px,var(--corner) left bottom 4px/5px 1px,
-    var(--corner) right 4px bottom/1px 5px,var(--corner) right bottom 4px/5px 1px;
-  background-repeat:no-repeat;
-}
-button:hover{--edge:#a34229;--line:#bd7654;color:#942f1e;background:#fff6e3}
-button.on{
-  --edge:#113c35;--line:#dab575;color:#fff1ce;
-  background:linear-gradient(125deg,#24564a,#10372f);
-}
-button.on::after{
-  content:"";position:absolute;left:50%;bottom:3px;
-  width:6px;height:6px;background:#b43b26;border:1px solid #f5cf8c;
-  transform:translate(-50%,50%) rotate(45deg);
-}
-button:focus-visible{outline:2px solid #a03922;outline-offset:3px}
-button:active{box-shadow:inset 0 2px 6px #321d1040}
+button::before{content:none}
+button:hover{background:#e8ece9;border-color:#cfd6d1;color:#111816}
+button.on{background:#173d37;border-color:#173d37;color:#ffffff}
+button.on::after{content:none}
+button:focus-visible{outline:2px solid #173d37;outline-offset:2px}
+button:active{background:#102c27}
 nav{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;container-type:inline-size}
-nav button{font-size:14px;letter-spacing:.04em;min-height:44px;padding:0 10px}
+nav button{font-size:14px;letter-spacing:.02em;min-height:42px;padding:0 10px}
 @container (max-width:939px){nav button{grid-column:span 2}}
 @container (max-width:459px){nav button{grid-column:span 5}}
 @media(max-width:640px){
